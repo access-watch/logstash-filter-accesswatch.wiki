@@ -1,17 +1,15 @@
-# Robot Database Specification
-
 The robot database is a JSON file containing a Database object.
 
-## Format
+# Format
 
-### Database Object
+## Database Object
 
 | Attribute | Type       | Description                 |
 |:----------|:-----------|:----------------------------|
 | robots    |  array     | A list of `Robot` objects.  |
 | regexps   |  array     | A list of `Regexp` objects. |
 
-### Robot Object
+## Robot Object
 
 | Attribute  | Type        | Description                                                  |
 |:-----------|:------------|:-------------------------------------------------------------|
@@ -36,7 +34,7 @@ User-Agent strings are represented as their md5-hex hash. So if you want to test
 
 CIDRs are represented as an array of 2 elements. The first element is the first IP address of the range, as an integer, and the second element is the number of addresses in the range. For example, `5.188.211.0/24` is represented as `[281470778004224 256]`.
 
-### Regexp Object
+## Regexp Object
 
 A regexp object describes a regular expression that can be used to check if a User-Agent string belongs to a robot.
 
@@ -44,7 +42,7 @@ A regexp object describes a regular expression that can be used to check if a Us
 |:----------|:----------:|------------------------------------:|
 | value     |  string    | The regular expression as a string. |
 
-## How to use the Database
+# How to use the Database
 
 For a complete description of the robot detection algorithm, see the Ruby source code of the Logstash plugin.
 
