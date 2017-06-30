@@ -39,7 +39,7 @@ CIDRs are represented as an array of 2 elements. The first element is the first 
 A regexp object describes a regular expression that can be used to check if a User-Agent string belongs to a robot.
 
 | Attribute | Type       | Description                         |
-|:----------|:----------:|------------------------------------:|
+|:----------|:-----------|:------------------------------------|
 | value     |  string    | The regular expression as a string. |
 
 # How to use the Database
