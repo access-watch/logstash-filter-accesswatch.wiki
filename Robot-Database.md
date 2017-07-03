@@ -17,9 +17,9 @@ The robot database is a JSON file containing a collection of Robot objects.
 The reputation attribute accepts 4 possible values:
 
 * *nice*: perfect, the robot is verified, its following internet best practices, you can trust it
-* *ok*: all right, the robot is known, but its not easy to verify it, or not following all best practices
+* *ok*: all right, the robot is known, but its not easy to verify its identity, or is not following internet best practices
 * *suspicious*: warning, nothing really harmful, but the robot is not disclosing its identity or has a questionnable activity
-* *bad*: danger, this robot is involved in harmful activity: scans, spam or attacks 
+* *bad*: danger, the robot is involved in harmful activity: scans, spam or attacks 
 
 IP addresses are represented as integers of arbitrary length. IPv4 addresses are first transformed into IPv4-mapped IPv6 addresses and then converted to integers. For example, to transform an `IPAddr` to an integer in Ruby, you would write: `i = ip.ipv4? ? ip.ipv4_mapped.to_i : ip.to_i`.
 
