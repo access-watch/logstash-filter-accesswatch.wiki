@@ -37,4 +37,4 @@ The idea behind the algorithm is to take the intersection of lists of robot cand
 * cidr-candidates = list of robots with same CIDR
 * ua-candidates = list of robots with same User-Agent
 
-The final list of candidates is given by: `(ip-candidates ⋃ cird-candidates) ⋂ ua-candidates`.
+The final list of candidates is given by: `(ip-candidates ⋃ cidr-candidates) ⋂ ua-candidates`.
