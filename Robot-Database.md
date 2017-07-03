@@ -1,4 +1,4 @@
-The robot database is a JSON file containing a collection of Robots objects.
+The robot database is a JSON file containing a collection of Robot objects.
 
 # Format
 
